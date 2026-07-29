@@ -65,7 +65,6 @@ builder.Services.AddMassTransit(mt =>
 
 });
 
-builder.Services.AddMassTransitHostedService();
 
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();

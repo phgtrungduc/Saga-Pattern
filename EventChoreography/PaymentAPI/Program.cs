@@ -42,7 +42,6 @@ builder.Services.AddMassTransit(mt =>
     mt.AddConsumer<StockEnoughtEventConsumer>();
 });
 
-builder.Services.AddMassTransitHostedService();
 
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();

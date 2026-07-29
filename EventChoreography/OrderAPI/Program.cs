@@ -65,7 +65,6 @@ builder.Services.AddMassTransit(mt =>
     mt.AddConsumer<PaymentCompletedEventConsumer>();
 });
 
-builder.Services.AddMassTransitHostedService();
 
 var app = builder.Build();
 

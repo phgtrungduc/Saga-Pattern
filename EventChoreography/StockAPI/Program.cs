@@ -56,7 +56,6 @@ builder.Services.AddMassTransit(mt =>
     mt.AddConsumer<PaymentCompletedEventConsumer>();
 });
 
-builder.Services.AddMassTransitHostedService();
 
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
