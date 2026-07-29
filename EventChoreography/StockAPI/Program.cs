@@ -15,12 +15,7 @@ builder.Services.AddControllers()
 );
 
 Assembly currentAssembly = Assembly.GetExecutingAssembly();
-var mapperConfig = new MapperConfiguration(config =>
-{
-    config.AddMaps(currentAssembly);
-});
-IMapper mapper = mapperConfig.CreateMapper();
-builder.Services.AddSingleton(mapper);
+builder.Services.AddAutoMapper(currentAssembly);
 
 builder.Services.AddDbContext<StockDbContext>(opt =>
 {
